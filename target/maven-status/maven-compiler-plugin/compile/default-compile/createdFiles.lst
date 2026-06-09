@@ -1,0 +1,9 @@
+com\exemplo\gestaopessoas2026\services\PessoaService.class
+com\exemplo\gestaopessoas2026\controller\PessoaController.class
+com\exemplo\gestaopessoas2026\exceptions\AcessoNaoAutorizadoException.class
+com\exemplo\gestaopessoas2026\exceptions\ExceptionResponse.class
+com\exemplo\gestaopessoas2026\handle\CustomExceptionHandler.class
+com\exemplo\gestaopessoas2026\model\Pessoa.class
+com\exemplo\gestaopessoas2026\exceptions\RequisicaoInvalidaException.class
+com\exemplo\gestaopessoas2026\GestaoPessoas2026Application.class
+com\exemplo\gestaopessoas2026\controller\TesteExcecoesController.class
